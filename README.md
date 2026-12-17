@@ -342,9 +342,9 @@ It includes:
           reminder materialization
           reminder dispatch
                     │
-           ┌─────┴─────┐
-               │           │
-           FCM V1        Email
+              ┌─────┴─────┐
+              │           │
+            FCM V1      Email
            (direct)   notifications
 ```
 
